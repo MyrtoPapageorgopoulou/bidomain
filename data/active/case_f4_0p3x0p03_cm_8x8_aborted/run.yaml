@@ -1,0 +1,20 @@
+run_key: f3
+model: active_parsimonious
+domain_cm: [0.3, 0.03, 0.0]
+grid_cells: [8, 8, 1]
+numrefs: 0
+dt_init_ms: 0.1
+t_end_ms: 10.0
+Mi_mS_per_cm: {x: <Mi_x>, y: <Mi_y>, z: 0.0}
+Me_mS_per_cm: {x: <Me_x>, y: <Me_y>, z: 0.0}
+chi_cm_inv: <chi>
+stimulus:
+  x_cm: [0.00, 0.06]
+  y_cm: [0.00, 0.006]
+  t_ms: [0.00, 2.00]
+  amplitude: "<I_stim>*3.3"
+ionic_model: parsimonious
+ionic_params: {source_file: "scripts/<dein_params_py>"}
+notes: "8×8 Zellen; Abbruch (Instabilität)."
+status: aborted
+abort_reason: "Divergenz/Instabilität; vermutlich zu grob + zu starker Stimulus."

@@ -1,0 +1,47 @@
+run_key: f1_k3
+model: active_parsimonious
+results:
+  ranges:
+    V_mV:  {min: -83.0, max: 36.0}
+    Ue_mV: {min: -17.0,  max: 9.1}
+    m:     {min: 5.7e-06, max: 1.0}
+    h:     {min: 3.0e-11,   max: 0.9}
+domain_cm: [1.0, 1.0, 0.0]
+grid_cells: [32, 32, 1]   # nach Refinement
+numrefs: 5
+dx_cm: 0.03125
+dy_cm: 0.03125
+dt_init_ms: 0.1
+t_end_ms: 20.0
+Mi_mS_per_cm: {x: 3.0,  y: 3.0,  z: 0.0}
+Me_mS_per_cm: {x: 10.0, y: 10.0, z: 0.0}
+chi_cm_inv: 2000.0
+stimulus:
+  units: per_area
+  x_cm: [0.00, 0.25]
+  y_cm: [0.00, 0.25]
+  t_ms: [0.00, 2.00]
+  amplitude: -25
+LimexTimeIntegrator: 3
+ionic_model: parsimonious
+cv_vth15_at_p1_0.25_0.25_p2_0.6_0.6_cm_s_inv: 45.24
+cv_vth_minus25_at_p1_0.15_0.15_p2_0.6_0.6_cm_s_inv: 45.01
+cv_vth_minus25_at_p1_0.15_0.15_p2_0.75_0.75_cm_s_inv: "Schwelle wurde nicht an beiden Punkten überschritten"
+cv_vth_minus25_at_p1_0.25_0.25_p2_0.6_0.6_cm_s_inv: 44.75
+cv_vth_minus25_at_p1_0.25_0.25_p2_0.75_0.75_cm_s_inv: "Schwelle wurde nicht an beiden Punkten überschritten."
+cv_vth_minus25_at_p1_0.25_0.25_p2_1.00_1.00_cm_s_inv: "Schwelle wurde nicht an beiden Punkten überschritten."
+timing:
+  measured_with: "/usr/bin/time -v"
+  timing_command: "bash -lc 'python3 bid.py > bid.txt 2>&1'"
+  elapsed_hms: "20:51.35"
+  elapsed_s: 1251.35
+  cpu_percent: 99
+  user_time_s: 1227.66
+  system_time_s: 23.26
+  max_rss_mb: 103.07
+  major_page_faults: 402
+  swaps: 0
+  exit_status: 0
+ionic_params: {source_file: "bid.py"}
+notes: "Referenzlauf (nach Jaeger). Stabil."
+status: ok

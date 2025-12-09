@@ -1,0 +1,47 @@
+run_key: f2_k2
+model: active_parsimonious
+results:
+  ranges:
+    V_mV:  {min: -83.0, max: 37.0}
+    Ue_mV: {min: -13.0,  max: 10.0}
+    m:     {min: 2.5e-07, max: 1.0}
+    h:     {min: 1.0e-11,   max: 0.9}
+domain_cm: [2.0, 2.0, 0.0]
+grid_cells: [64, 64, 1]   # nach Refinement
+numrefs: 6
+dx_cm: 0.03125
+dy_cm: 0.03125
+dt_init_ms: 0.1
+t_end_ms: 20.0
+Mi_mS_per_cm: {x: 3.0,  y: 3.0,  z: 0.0}
+Me_mS_per_cm: {x: 10.0, y: 10.0, z: 0.0}
+chi_cm_inv: 2000.0
+stimulus:
+  units: per_area
+  x_cm: [0.00, 0.5]
+  y_cm: [0.00, 0.5]
+  t_ms: [0.00, 2.0]
+  amplitude: -25
+LimexTimeIntegrator: 2
+ionic_model: parsimonious
+cv_vth15_at_p1_0.25_0.25_p2_0.6_0.6_cm_s_inv: 56.96
+cv_vth_minus25_at_p1_0.15_0.15_p2_0.6_0.6_cm_s_inv: 73.32
+cv_vth_minus25_at_p1_0.15_0.15_p2_0.75_0.75_cm_s_inv: 62.16
+cv_vth_minus25_at_p1_0.25_0.25_p2_0.6_0.6_cm_s_inv: 57.02
+cv_vth_minus25_at_p1_0.25_0.25_p2_0.75_0.75_cm_s_inv: 51.80
+cv_vth_minus25_at_p1_0.25_0.25_p2_1.60_1.60_cm_s_inv: "Schwelle wurde nicht an beiden Punkten überschritten."
+timing:
+  measured_with: "/usr/bin/time -v"
+  timing_command: "bash -lc 'python3 bid.py > bid.txt 2>&1'"
+  elapsed_hms: "10:32:41"
+  elapsed_s: 37961
+  cpu_percent: 27
+  user_time_s: 10491.55
+  system_time_s: 39.16
+  max_rss_mb: 379.7
+  major_page_faults: 0
+  swaps: 0
+  exit_status: 0
+ionic_params: {source_file: "bid.py"}
+notes: "Vergleichlauf mit 1x1 Domäne. Stabil. Stoppt bei ungefähr 55% der Raums"
+status: ok

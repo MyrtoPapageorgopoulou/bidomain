@@ -1,0 +1,50 @@
+Accepted steps (unique): 638
+dt   min/median/mean/max = 0.001196 / 0.013645 / 0.0313476 / 0.5317
+dt_pred   min/median/mean/max = 0.001196 / 0.01369 / 0.0333433 / 0.8678
+order q=2: 624 steps
+order q=3: 14 steps
+ErrorEst_max min/median/mean/max: 1.000e+00 / 1.000e+00 / 1.000e+00 / 1.000e+00
+errorest_group min/median/mean/max: 1.000e+00 / 1.000e+00 / 1.000e+00 / 1.000e+00
+ErrorEst1 min/median/mean/max: 2.450e-05 / 1.594e-03 / 1.754e-03 / 2.568e-02
+ErrorEst2 min/median/mean/max: 3.837e-04 / 6.568e-04 / 7.834e-04 / 1.968e-03
+[V, group 1]
+  unorm2 min/median/mean/max: 4.965e+08 / 9.012e+08 / 2.165e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 2.030e-04 / 3.195e+00 / 2.819e+01 / 1.089e+02
+  ratio2 min/median/mean/max: 3.213e-13 / 1.324e-09 / 1.662e-08 / 1.426e-07
+  rel_squared min/median/mean/max: 3.213e-13 / 1.324e-09 / 1.662e-08 / 1.426e-07
+[V, group 2]
+  unorm2 min/median/mean/max: 5.911e+09 / 6.162e+09 / 6.124e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 3.768e-04 / 3.341e-02 / 1.537e-01 / 7.244e-01
+  ratio2 min/median/mean/max: 6.081e-14 / 5.423e-12 / 2.546e-11 / 1.199e-10
+  rel_squared min/median/mean/max: 6.081e-14 / 5.423e-12 / 2.546e-11 / 1.199e-10
+[Ue, group 1]
+  unorm2 min/median/mean/max: 4.966e+08 / 9.014e+08 / 2.166e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 2.030e-04 / 3.197e+00 / 2.839e+01 / 1.092e+02
+  ratio2 min/median/mean/max: 3.214e-13 / 1.356e-09 / 1.673e-08 / 1.427e-07
+  rel_squared min/median/mean/max: 4.665e-10 / 1.907e-06 / 4.128e-06 / 6.594e-04
+[Ue, group 2]
+  unorm2 min/median/mean/max: 5.911e+09 / 6.162e+09 / 6.124e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 3.986e-04 / 3.597e-02 / 1.551e-01 / 7.272e-01
+  ratio2 min/median/mean/max: 6.433e-14 / 5.839e-12 / 2.570e-11 / 1.204e-10
+  rel_squared min/median/mean/max: 5.384e-08 / 2.823e-07 / 5.718e-07 / 3.872e-06
+[m, group 1]
+  unorm2 min/median/mean/max: 4.975e+08 / 9.021e+08 / 2.166e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 2.030e-04 / 3.201e+00 / 2.841e+01 / 1.093e+02
+  ratio2 min/median/mean/max: 3.209e-13 / 1.357e-09 / 1.673e-08 / 1.424e-07
+  rel_squared min/median/mean/max: 5.584e-10 / 2.270e-06 / 4.425e-06 / 6.594e-04
+[m, group 2]
+  unorm2 min/median/mean/max: 5.911e+09 / 6.162e+09 / 6.124e+09 / 6.198e+09
+  enorm2 min/median/mean/max: 3.986e-04 / 3.597e-02 / 1.551e-01 / 7.272e-01
+  ratio2 min/median/mean/max: 6.433e-14 / 5.839e-12 / 2.570e-11 / 1.204e-10
+  rel_squared min/median/mean/max: 1.472e-07 / 4.322e-07 / 8.058e-07 / 3.872e-06
+[h, group 1]
+  unorm2 min/median/mean/max: 4.975e+08 / 9.022e+08 / 2.166e+09 / 6.199e+09
+  enorm2 min/median/mean/max: 2.030e-04 / 3.203e+00 / 2.841e+01 / 1.093e+02
+  ratio2 min/median/mean/max: 3.209e-13 / 1.357e-09 / 1.673e-08 / 1.425e-07
+  rel_squared min/median/mean/max: 6.003e-10 / 2.541e-06 / 5.203e-06 / 6.594e-04
+[h, group 2]
+  unorm2 min/median/mean/max: 5.911e+09 / 6.162e+09 / 6.125e+09 / 6.199e+09
+  enorm2 min/median/mean/max: 3.986e-04 / 3.597e-02 / 1.551e-01 / 7.272e-01
+  ratio2 min/median/mean/max: 6.432e-14 / 5.838e-12 / 2.569e-11 / 1.204e-10
+  rel_squared min/median/mean/max: 1.472e-07 / 4.322e-07 / 8.058e-07 / 3.872e-06
+Rejected (counted by 'reject' hits in log): 24

@@ -1,0 +1,7 @@
+Accepted steps (unique): 70
+dt   min/median/mean/max = 6.681e-05 / 0.030245 / 0.285732 / 1.717
+dt_pred   min/median/mean/max = 6.681e-05 / 0.03737 / 0.381924 / 3.435
+order q=3: 70 steps
+ErrorEst_max: min/median/mean/max = 0.0002564 / 0.006446 / 0.00713471 / 0.02698
+ErrorEst1: min/median/mean/max = 0.0002564 / 0.006446 / 0.00713471 / 0.02698
+ErrorEst2: min/median/mean/max = 3.655e-06 / 0.00037685 / 0.000415519 / 0.0009704

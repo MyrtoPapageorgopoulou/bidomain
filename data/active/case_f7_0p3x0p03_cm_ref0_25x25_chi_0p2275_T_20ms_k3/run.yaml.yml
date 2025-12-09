@@ -1,0 +1,68 @@
+run_key: f7
+model: active_parsimonious
+results:
+  ranges:
+    V_mV:  {min: -83.0, max: 36.0}
+    Ue_mV: {min: -2.6,  max: 2.2}
+    m:     {min: 1.5e-7, max: 1.0}
+    h:     {min: 6.6e-11,   max: 0.9}
+domain_μm: [3000.0, 300.0]   
+domain_cm: [0.3, 0.03]
+grid_cells_2D: [25, 25, 1]
+numrefs: 0
+dx_μm: 120
+dx_cm: 0.012
+dy_μm: 12
+dy_cm: 0.0012
+dt_init_ms: 0.1
+t_end_ms: 20.0
+Vi_percent: 65
+Ajx_percent: 70
+Ajy_percent: 30
+Mi_mS_per_μm: {x: 3e-4,  y: 3e-05,  z: 0.0}
+Me_mS_per_μm: {x: 10.0e-4, y: 10.0e-4, z: 0.0}
+chi_μm_inv: 0.2275
+chi_cm_inv: 2275.0
+stimulus:
+  units: per_area
+  x_cm: [0.00, 750.0]
+  y_cm: [0.00, 75.0]
+  t_ms: [0.00, 2.00]
+  Iscale: 2.3
+  amplitude_μA_μm_hoch2_inv: -2.5e-7
+  amplitude_μA_cm_hoch2_inv: -25
+LimexTimeIntegrator: 3
+ionic_model: parsimonious
+cv_vth_minus25_at_p1_250_25_p2_1000_100_cm_s_inv: 
+cv_vth_minus25_at_p1_250_25_p2_1000_25_cm_s_inv: 
+cv_vth_minus25_at_p1_250_25_p2_250_300_cm_s_inv: 
+cv_vth_minus25_at_p1_1000_150_p2_2500_150_cm_s_inv: 
+cv_vth_15_at_p1_1000_150_p2_2500_150_cm_s_inv: 
+cv_vth_minus25_at_p1_1500_75_p2_1500_225_cm_s_inv: 
+cv_vth_15_at_p1_1500_75_p2_1500_225_cm_s_inv: 
+
+
+timing:
+  measured_with: "/usr/bin/time -v"
+  timing_command: "bash -lc 'python3 bid.py > bid.txt 2>&1'"
+  elapsed_hms: ""
+  elapsed_s:  
+  cpu_percent:
+  user_time_s: 
+  system_time_s: 
+  max_rss_mb: 
+  major_page_faults: 
+  minor_page_faults: 
+  voluntary_ctxt_switches:
+  involuntary_ctxt_switches: 
+  fs_inputs: 
+  fs_outputs: 
+  socket_msgs_sent: 
+  socket_msgs_received:
+  signals_delivered: 
+  page_size_bytes: 
+  swaps: 
+  exit_status: 
+ionic_params: {source_file: "bid.py"}
+notes: "Hauptlauf Anisotropie. Stabil."
+status: ok

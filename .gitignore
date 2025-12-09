@@ -1,0 +1,13 @@
+*.vtu
+*.vts
+*.vtk
+
+*.png
+*.pdf
+*.svg
+
+*.csv
+vtu/
+plots/
+output/
+fig/

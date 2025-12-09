@@ -1,0 +1,14 @@
+Accepted steps: 12
+[ms] dt_ms   min/median/mean/max = 0.001 / 0.2395 / 0.833386 / 3.831
+order q=2: 3 steps
+order q=3: 2 steps
+order q=4: 7 steps
+enorm2 min/median/mean/max: 3.963e-17 / 2.130e-07 / 3.066e-06 / 3.249e-05
+unorm2 min/median/mean/max: 4.605e+01 / 4.943e+01 / 5.102e+01 / 5.759e+01
+ratio2 min/median/mean/max: 6.882e-19 / 4.086e-09 / 6.476e-08 / 6.869e-07
+rel_squared min/median/mean/max: 7.486e-12 / 4.431e-06 / 7.848e-06 / 2.813e-05
+ErrorEst_max min/median/mean/max: 1.508e-06 / 1.965e-03 / 4.222e-03 / 1.441e-02
+ErrorEst1 min/median/mean/max: 1.508e-06 / 1.965e-03 / 4.222e-03 / 1.441e-02
+ErrorEst2 min/median/mean/max: 3.429e-08 / 5.001e-04 / 5.318e-04 / 1.558e-03
+ErrorEst3 min/median/mean/max: 8.296e-10 / 5.348e-05 / 6.272e-05 / 1.651e-04
+Rejected (counted by 'reject' hits in log): 0

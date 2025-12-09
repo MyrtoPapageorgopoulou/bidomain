@@ -1,0 +1,7 @@
+Accepted steps (unique): 54
+dt   min/median/mean/max = 0.001316 / 0.15245 / 0.370359 / 2.308
+dt_pred   min/median/mean/max = 0.001316 / 0.19895 / 0.515986 / 4.99
+order q=3: 54 steps
+ErrorEst_max: min/median/mean/max = 0.0001704 / 0.006726 / 0.00773934 / 0.02714
+ErrorEst1: min/median/mean/max = 0.0001704 / 0.006726 / 0.00773934 / 0.02714
+ErrorEst2: min/median/mean/max = 2.167e-06 / 0.0003932 / 0.000448373 / 0.000988

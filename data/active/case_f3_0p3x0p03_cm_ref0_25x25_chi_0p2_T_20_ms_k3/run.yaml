@@ -1,0 +1,28 @@
+run_key: f3_k3
+model: active_parsimonious
+results:
+  ranges:
+    V_mV:  {min: -83.0, max: 37.0}
+    Ue_mV: {min: -2.0,  max: 1.7}
+    m:     {min: 1.6e-08, max: 1.0}
+    h:     {min: 5.8e-11,   max: 0.9}
+domain_cm: [0.3, 0.03, 0.0]
+grid_cells: [25, 25, 1]
+numrefs: 0
+dx_cm: 0.012
+dy_cm: 0.0012
+dt_init_ms: 0.1
+t_end_ms: 20.0
+Mi_mS_per_cm: {x: 3.0,  y: 3.0,  z: 0.0}
+Me_mS_per_cm: {x: 10.0, y: 10.0, z: 0.0}
+chi_cm_inv: 2000.0
+stimulus:
+  units: per_area
+  x_cm: [0.00, 0.075]
+  y_cm: [0.00, 0.0075]
+  t_ms: [0.00, 2.00]
+  amplitude_uA_per_cm2: 25
+ionic_model: parsimonious
+ionic_params: {source_file: "bid_cells25.py"}
+notes: "0.3×0.03 cm², 25×25; χ fix = 0.2 1/µm (2000 1/cm); Stimulus auf 1/4 der Domäne; dt_start=0.1 ms; t_end=20 ms."
+status: ok

@@ -1,0 +1,2 @@
+Accepted rows: 0
+Rejected (counted by 'reject' hits in log): 12

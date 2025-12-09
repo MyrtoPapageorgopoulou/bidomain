@@ -1,0 +1,68 @@
+run_key: f5_Vi75
+model: active_parsimonious
+results:
+  ranges:
+    V_mV:  {min: -83.0, max: 39.0}
+    Ue_mV: {min: -4.7,  max: 3.6}
+    m:     {min: 4.1e-07, max: 1.0}
+    h:     {min: 7.3e-11,   max: 0.9}
+domain_μm: [3000.0, 300.0]   
+domain_cm: [0.3, 0.03]
+grid_cells_2D: [25, 25, 1]
+numrefs: 0
+dx_μm: 120
+dx_cm: 0.012
+dy_μm: 12
+dy_cm: 0.0012
+dt_init_ms: 0.1
+t_end_ms: 20.0
+Vi_percent: 75
+Ajx_percent: 80
+Ajy_percent: 20
+Mi_mS_per_μm: {x: 1.875e-4,  y: 1.2e-05,  z: 0.0}
+Me_mS_per_μm: {x: 5.0e-4, y: 5.0e-4, z: 0.0}
+chi_μm_inv: 0.2625
+chi_cm_inv: 2625.0
+stimulus:
+  units: per_area
+  x_cm: [0.00, 750.0]
+  y_cm: [0.00, 75.0]
+  t_ms: [0.00, 2.00]
+  Iscale: 2.0
+  amplitude_μA_μm_hoch2_inv: -2.5e-7
+  amplitude_μA_cm_hoch2_inv: -25
+LimexTimeIntegrator: 3
+ionic_model: parsimonious
+cv_vth_minus25_at_p1_250_25_p2_1000_100_cm_s_inv: 52.34
+cv_vth_minus25_at_p1_250_25_p2_1000_25_cm_s_inv: 64.66
+cv_vth_minus25_at_p1_250_25_p2_250_300_cm_s_inv: 13.82
+cv_vth_minus25_at_p1_1000_150_p2_2500_150_cm_s_inv: 41.67
+cv_vth_15_at_p1_1000_150_p2_2500_150_cm_s_inv: 41.55
+cv_vth_minus25_at_p1_1500_75_p2_1500_225_cm_s_inv: 27.27
+cv_vth_15_at_p1_1500_75_p2_1500_225_cm_s_inv: 26.32
+
+
+timing:
+  measured_with: "/usr/bin/time -v"
+  timing_command: "bash -lc 'python3 bid.py > bid.txt 2>&1'"
+  elapsed_hms: "3:11.20"
+  elapsed_s: 191.20 
+  cpu_percent: 100
+  user_time_s: 187.07
+  system_time_s: 5.27
+  max_rss_mb: 118.3
+  major_page_faults: 0
+  minor_page_faults: 3923390
+  voluntary_ctxt_switches: 58
+  involuntary_ctxt_switches: 1749
+  fs_inputs: 0
+  fs_outputs: 11136
+  socket_msgs_sent: 0
+  socket_msgs_received: 0
+  signals_delivered: 0
+  page_size_bytes: 4096
+  swaps: 0
+  exit_status: 0
+ionic_params: {source_file: "bid.py"}
+notes: "Referenzlauf (nach Jaeger). Stabil."
+status: ok

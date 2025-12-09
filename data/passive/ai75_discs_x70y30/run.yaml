@@ -1,0 +1,20 @@
+# data/passive/ai75/run.yaml
+run_key: ai75
+model: passive
+alpha_i: 0.75                # Volumenfraktion intra
+Ajx: 0.7                     # 80% area disc perp in x
+Ajy: 0.3                     # 20% area disc perp in y
+chi_cm_inv: 2625             # 1/cm
+domain_cm: [0.30, 0.03, 0]   # (Lx, Ly, Lz)
+grid: [25, 25, 1]            # Nx, Ny, Nz (Anzahl Zellen)
+dt_ms: 0.05
+stimulus:
+   x_cm: [0.00, 0.06],
+   y_cm: [0.00, 0.006],
+   t_ms: [0.00, 2.00],
+   amplitude: "-25",
+  source: "-6.0*Istim*chi"
+Mi_mS_per_cm: {x: 1.78,   y: 0.1765, z: 0.0}
+Me_mS_per_cm: {x: 5.0,    y: 5.0,    z: 0.0}
+field_names: {V: V, Ue: Ue}
+notes: "passiver Lauf, anisotropes Mi, isotropes Me"

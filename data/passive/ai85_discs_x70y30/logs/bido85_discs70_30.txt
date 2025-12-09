@@ -1,0 +1,1971 @@
+| ---------------------------------------------------------------------------- |
+|  Number of DoFs (All Procs)                                                  |
+|  Algebra: Block 1 (divide by 1 for #Index)                                   |
+|                                                                              |
+|    GridLevel   |       Domain |     0: Inner |  1: Boundary                  |
+| ---------------------------------------------------------------------------- |
+| (lev,    0)    |         1352 |         1152 |          200 |
+| (lev,    0, g) |         1352 |         1152 |          200 |
+| (surf, top)    |         1352 |         1152 |          200 |
+| ---------------------------------------------------------------------------- |
+| For Legend and Options: print_statistic("legend").                           |
+| ---------------------------------------------------------------------------- |
++++ LimexTimestep +++1
+ntest=2
+k= 0, A[k]=4, gamma[k]=2	1.11803[1,1,7,7,0.001]	
+Set space:IGridFunctionSpace+++ Integrating: [	0	, 	0.1	] with	0.1
++++ Timestep +++1
+PREP: 1, 0.1, 0.1, 0
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.698920e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    2.146995e-07    7.955016e-01
+   # Average reduction over 1 steps: 7.955016e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	0.000000e+00	, 	1.000000e-01	] with	5.000000e-02
++++ Timestep +++1
+PREP: 1.000000e+00, 5.000000e-02, 5.000000e-02, 0.000000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.349460e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.161379e-07    8.606247e-01
+   # Average reduction over 1 steps: 8.606247e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000000e+00, 5.000000e-02, 5.000000e-02, 5.000000e-02
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.161379e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.059848e-07    9.125777e-01
+   # Average reduction over 1 steps: 9.125777e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:3.144761e+01/5.828620e+01=5.395379e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000000e+00
+ui-2=5.681797e+09	ei-2=6.510634e+03	unorm2=5.681797e+09	enorm2=6.510634e+03	ratio2=1.145876e-06	max. rel (squared) =1.145876e-06
+ui-2=6.702450e+03	ei-2=3.090189e+01	unorm2=5.681804e+09	enorm2=6.541536e+03	ratio2=1.151313e-06	max. rel (squared) =4.610536e-03
+eps=1.072993e-03
+ ErrorEst[1]=1.072993e-03;
+j=1: eps=1.072993e-03, lambda(j)=8.634688e-01, epsilon(j)=1.158119e+00<= alpha(k, qcurr)=1.118034e+00< alpha(k, qcurr+1)=0.000000e+00, A=7.000000e+00, W=8.106836e+00
++++++
+get_increase_factor() gives 2.000000e+00 
++++++++koptim=	1,	 eps(k)=1.072993e-03,	 q=	1(2), lambda(q)=8.634688e-01, alpha(q-1,q)=0.000000e+00dt(q)=8.634688e-02
+Time: 1.110e-01s
++++ LimexTimestep +++1 FAILED
+LIMEX-REJECTING:	0.000e+00	1.000e-01	8.635e-02
++++ LimexTimestep +++1
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	0.000e+00	, 	8.635e-02	] with	8.635e-02
++++ Timestep +++1
+PREP: 1.000e+00, 8.635e-02, 8.635e-02, 0.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.330e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.890e-07    8.110e-01
+   # Average reduction over 1 steps: 8.110e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	0.000e+00	, 	8.635e-02	] with	4.317e-02
++++ Timestep +++1
+PREP: 1.000e+00, 4.317e-02, 4.317e-02, 0.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.165e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.016e-07    8.720e-01
+   # Average reduction over 1 steps: 8.720e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.317e-02, 4.317e-02, 4.317e-02
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.016e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.343e-08    9.196e-01
+   # Average reduction over 1 steps: 9.196e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.749e+01/5.129e+01=5.360e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.692e+09	ei-2=4.400e+03	unorm2=5.692e+09	enorm2=4.400e+03	ratio2=7.731e-07	max. rel (squared) =7.731e-07
+ui-2=5.331e+03	ei-2=2.102e+01	unorm2=5.692e+09	enorm2=4.421e+03	ratio2=7.768e-07	max. rel (squared) =3.942e-03
+eps=8.814e-04
+ ErrorEst[1]=8.814e-04;
+j=1: eps=8.814e-04, lambda(j)=9.527e-01, epsilon(j)=1.050e+00<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=7.347e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=8.814e-04,	 q=	1(2), lambda(q)=9.527e-01, alpha(q-1,q)=0.000e+00dt(q)=8.227e-02
+Time: 9.700e-02s
++++ LimexTimestep +++1 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	0.000e+00	8.635e-02	8.227e-02	q=	2
++++ LimexTimestep +++2
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	8.635e-02	, 	1.686e-01	] with	8.227e-02
++++ Timestep +++1
+PREP: 1.000e+00, 8.227e-02, 8.227e-02, 8.635e-02
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.762e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.577e-07    8.948e-01
+   # Average reduction over 1 steps: 8.948e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	8.635e-02	, 	1.686e-01	] with	4.113e-02
++++ Timestep +++1
+PREP: 1.000e+00, 4.113e-02, 4.113e-02, 8.635e-02
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.812e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.285e-08    9.403e-01
+   # Average reduction over 1 steps: 9.403e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.113e-02, 4.113e-02, 1.275e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.285e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    7.848e-08    9.472e-01
+   # Average reduction over 1 steps: 9.472e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.258e+01/4.292e+01=5.260e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.633e+09	ei-2=1.806e+03	unorm2=5.633e+09	enorm2=1.806e+03	ratio2=3.206e-07	max. rel (squared) =3.206e-07
+ui-2=1.644e+04	ei-2=8.740e+00	unorm2=5.633e+09	enorm2=1.815e+03	ratio2=3.222e-07	max. rel (squared) =5.317e-04
+eps=5.676e-04
+ ErrorEst[1]=5.676e-04;
+j=1: eps=5.676e-04, lambda(j)=1.187e+00, epsilon(j)=8.423e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.896e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.676e-04,	 q=	1(2), lambda(q)=1.187e+00, alpha(q-1,q)=0.000e+00dt(q)=9.767e-02
+Time: 1.000e-01s
++++ LimexTimestep +++2 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	8.635e-02	8.227e-02	9.767e-02	q=	2
++++ LimexTimestep +++3
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	1.686e-01	, 	2.663e-01	] with	9.767e-02
++++ Timestep +++1
+PREP: 1.000e+00, 9.767e-02, 9.767e-02, 1.686e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.855e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.673e-07    9.018e-01
+   # Average reduction over 1 steps: 9.018e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	1.686e-01	, 	2.663e-01	] with	4.883e-02
++++ Timestep +++1
+PREP: 1.000e+00, 4.883e-02, 4.883e-02, 1.686e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.275e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.768e-08    9.454e-01
+   # Average reduction over 1 steps: 9.454e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.883e-02, 4.883e-02, 2.174e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.768e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.331e-08    9.502e-01
+   # Average reduction over 1 steps: 9.502e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.381e+01/4.534e+01=5.252e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.568e+09	ei-2=1.851e+03	unorm2=5.568e+09	enorm2=1.851e+03	ratio2=3.324e-07	max. rel (squared) =3.324e-07
+ui-2=3.060e+04	ei-2=7.640e+00	unorm2=5.568e+09	enorm2=1.858e+03	ratio2=3.338e-07	max. rel (squared) =2.497e-04
+eps=5.777e-04
+ ErrorEst[1]=5.777e-04;
+j=1: eps=5.777e-04, lambda(j)=1.177e+00, epsilon(j)=8.498e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.949e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.777e-04,	 q=	1(2), lambda(q)=1.177e+00, alpha(q-1,q)=0.000e+00dt(q)=1.149e-01
+Time: 1.060e-01s
++++ LimexTimestep +++3 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	1.686e-01	9.767e-02	1.149e-01	q=	2
++++ LimexTimestep +++4
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.663e-01	, 	3.812e-01	] with	1.149e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.149e-01, 1.149e-01, 2.663e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.953e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.767e-07    9.046e-01
+   # Average reduction over 1 steps: 9.046e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.663e-01	, 	3.812e-01	] with	5.746e-02
++++ Timestep +++1
+PREP: 1.000e+00, 5.746e-02, 5.746e-02, 2.663e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.767e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.254e-08    9.475e-01
+   # Average reduction over 1 steps: 9.475e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 5.746e-02, 5.746e-02, 3.237e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.254e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.804e-08    9.514e-01
+   # Average reduction over 1 steps: 9.514e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.500e+01/4.764e+01=5.247e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.497e+09	ei-2=1.943e+03	unorm2=5.497e+09	enorm2=1.943e+03	ratio2=3.534e-07	max. rel (squared) =3.534e-07
+ui-2=4.566e+04	ei-2=6.123e+00	unorm2=5.497e+09	enorm2=1.949e+03	ratio2=3.545e-07	max. rel (squared) =1.341e-04
+eps=5.954e-04
+ ErrorEst[1]=5.954e-04;
+j=1: eps=5.954e-04, lambda(j)=1.159e+00, epsilon(j)=8.627e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.039e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.954e-04,	 q=	1(2), lambda(q)=1.159e+00, alpha(q-1,q)=0.000e+00dt(q)=1.332e-01
+Time: 1.110e-01s
++++ LimexTimestep +++4 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.663e-01	1.149e-01	1.332e-01	q=	2
++++ LimexTimestep +++5
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	3.812e-01	, 	5.144e-01	] with	1.332e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.332e-01, 1.332e-01, 3.812e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.034e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.843e-07    9.061e-01
+   # Average reduction over 1 steps: 9.061e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	3.812e-01	, 	5.144e-01	] with	6.661e-02
++++ Timestep +++1
+PREP: 1.000e+00, 6.661e-02, 6.661e-02, 3.812e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.017e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.647e-08    9.486e-01
+   # Average reduction over 1 steps: 9.486e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 6.661e-02, 6.661e-02, 4.478e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.647e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.184e-08    9.520e-01
+   # Average reduction over 1 steps: 9.520e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.592e+01/4.942e+01=5.245e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.421e+09	ei-2=2.027e+03	unorm2=5.421e+09	enorm2=2.027e+03	ratio2=3.739e-07	max. rel (squared) =3.739e-07
+ui-2=5.966e+04	ei-2=4.430e+00	unorm2=5.422e+09	enorm2=2.031e+03	ratio2=3.747e-07	max. rel (squared) =7.425e-05
+eps=6.121e-04
+ ErrorEst[1]=6.121e-04;
+j=1: eps=6.121e-04, lambda(j)=1.143e+00, epsilon(j)=8.747e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.123e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.121e-04,	 q=	1(2), lambda(q)=1.143e+00, alpha(q-1,q)=0.000e+00dt(q)=1.523e-01
+Time: 1.080e-01s
++++ LimexTimestep +++5 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	3.812e-01	1.332e-01	1.523e-01	q=	2
++++ LimexTimestep +++6
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	5.144e-01	, 	6.667e-01	] with	1.523e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.523e-01, 1.523e-01, 5.144e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.093e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.898e-07    9.068e-01
+   # Average reduction over 1 steps: 9.068e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	5.144e-01	, 	6.667e-01	] with	7.615e-02
++++ Timestep +++1
+PREP: 1.000e+00, 7.615e-02, 7.615e-02, 5.144e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.046e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.934e-08    9.493e-01
+   # Average reduction over 1 steps: 9.493e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 7.615e-02, 7.615e-02, 5.906e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.934e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.459e-08    9.522e-01
+   # Average reduction over 1 steps: 9.522e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.656e+01/5.064e+01=5.244e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.341e+09	ei-2=2.099e+03	unorm2=5.341e+09	enorm2=2.099e+03	ratio2=3.930e-07	max. rel (squared) =3.930e-07
+ui-2=7.142e+04	ei-2=2.913e+00	unorm2=5.341e+09	enorm2=2.102e+03	ratio2=3.935e-07	max. rel (squared) =4.079e-05
+eps=6.273e-04
+ ErrorEst[1]=6.273e-04;
+j=1: eps=6.273e-04, lambda(j)=1.129e+00, epsilon(j)=8.855e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.199e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.273e-04,	 q=	1(2), lambda(q)=1.129e+00, alpha(q-1,q)=0.000e+00dt(q)=1.720e-01
+Time: 1.080e-01s
++++ LimexTimestep +++6 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	5.144e-01	1.523e-01	1.720e-01	q=	2
++++ LimexTimestep +++7
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	6.667e-01	, 	8.387e-01	] with	1.720e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.720e-01, 1.720e-01, 6.667e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.130e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.932e-07    9.073e-01
+   # Average reduction over 1 steps: 9.073e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	6.667e-01	, 	8.387e-01	] with	8.600e-02
++++ Timestep +++1
+PREP: 1.000e+00, 8.600e-02, 8.600e-02, 6.667e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.065e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.011e-07    9.497e-01
+   # Average reduction over 1 steps: 9.497e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 8.600e-02, 8.600e-02, 7.527e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.011e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.630e-08    9.523e-01
+   # Average reduction over 1 steps: 9.523e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.690e+01/5.129e+01=5.244e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.257e+09	ei-2=2.147e+03	unorm2=5.257e+09	enorm2=2.147e+03	ratio2=4.084e-07	max. rel (squared) =4.084e-07
+ui-2=8.056e+04	ei-2=1.799e+00	unorm2=5.257e+09	enorm2=2.149e+03	ratio2=4.088e-07	max. rel (squared) =2.233e-05
+eps=6.393e-04
+ ErrorEst[1]=6.393e-04;
+j=1: eps=6.393e-04, lambda(j)=1.119e+00, epsilon(j)=8.940e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.258e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.393e-04,	 q=	1(2), lambda(q)=1.119e+00, alpha(q-1,q)=0.000e+00dt(q)=1.924e-01
+Time: 1.110e-01s
++++ LimexTimestep +++7 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	6.667e-01	1.720e-01	1.924e-01	q=	2
++++ LimexTimestep +++8
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	8.387e-01	, 	1.031e+00	] with	1.924e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.924e-01, 1.924e-01, 8.387e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.148e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.950e-07    9.077e-01
+   # Average reduction over 1 steps: 9.077e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	8.387e-01	, 	1.031e+00	] with	9.620e-02
++++ Timestep +++1
+PREP: 1.000e+00, 9.620e-02, 9.620e-02, 8.387e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.074e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.020e-07    9.500e-01
+   # Average reduction over 1 steps: 9.500e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 9.620e-02, 9.620e-02, 9.349e-01
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.020e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.717e-08    9.525e-01
+   # Average reduction over 1 steps: 9.525e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.700e+01/5.150e+01=5.243e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.170e+09	ei-2=2.161e+03	unorm2=5.170e+09	enorm2=2.161e+03	ratio2=4.181e-07	max. rel (squared) =4.181e-07
+ui-2=8.730e+04	ei-2=1.122e+00	unorm2=5.170e+09	enorm2=2.163e+03	ratio2=4.183e-07	max. rel (squared) =1.285e-05
+eps=6.468e-04
+ ErrorEst[1]=6.468e-04;
+j=1: eps=6.468e-04, lambda(j)=1.112e+00, epsilon(j)=8.991e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.294e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.468e-04,	 q=	1(2), lambda(q)=1.112e+00, alpha(q-1,q)=0.000e+00dt(q)=2.140e-01
+Time: 1.100e-01s
++++ LimexTimestep +++8 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	8.387e-01	1.924e-01	2.140e-01	q=	2
++++ LimexTimestep +++9
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	1.031e+00	, 	1.245e+00	] with	2.140e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.140e-01, 2.140e-01, 1.031e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.155e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.957e-07    9.083e-01
+   # Average reduction over 1 steps: 9.083e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	1.031e+00	, 	1.245e+00	] with	1.070e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.070e-01, 1.070e-01, 1.031e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.077e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.024e-07    9.504e-01
+   # Average reduction over 1 steps: 9.504e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.070e-01, 1.070e-01, 1.138e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.024e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.756e-08    9.528e-01
+   # Average reduction over 1 steps: 9.528e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.697e+01/5.145e+01=5.242e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.079e+09	ei-2=2.143e+03	unorm2=5.079e+09	enorm2=2.143e+03	ratio2=4.220e-07	max. rel (squared) =4.220e-07
+ui-2=9.217e+04	ei-2=7.718e-01	unorm2=5.079e+09	enorm2=2.144e+03	ratio2=4.221e-07	max. rel (squared) =8.374e-06
+eps=6.497e-04
+ ErrorEst[1]=6.497e-04;
+j=1: eps=6.497e-04, lambda(j)=1.110e+00, epsilon(j)=9.012e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.308e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.497e-04,	 q=	1(2), lambda(q)=1.110e+00, alpha(q-1,q)=0.000e+00dt(q)=2.374e-01
+Time: 1.100e-01s
++++ LimexTimestep +++9 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	1.031e+00	2.140e-01	2.374e-01	q=	2
++++ LimexTimestep +++10
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	1.245e+00	, 	1.483e+00	] with	2.374e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.374e-01, 2.374e-01, 1.245e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.158e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.962e-07    9.088e-01
+   # Average reduction over 1 steps: 9.088e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	1.245e+00	, 	1.483e+00	] with	1.187e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.187e-01, 1.187e-01, 1.245e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.079e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.026e-07    9.507e-01
+   # Average reduction over 1 steps: 9.507e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.187e-01, 1.187e-01, 1.364e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.026e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.778e-08    9.530e-01
+   # Average reduction over 1 steps: 9.530e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.689e+01/5.133e+01=5.240e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.986e+09	ei-2=2.105e+03	unorm2=4.986e+09	enorm2=2.105e+03	ratio2=4.223e-07	max. rel (squared) =4.223e-07
+ui-2=9.572e+04	ei-2=6.072e-01	unorm2=4.986e+09	enorm2=2.106e+03	ratio2=4.224e-07	max. rel (squared) =6.344e-06
+eps=6.499e-04
+ ErrorEst[1]=6.499e-04;
+j=1: eps=6.499e-04, lambda(j)=1.109e+00, epsilon(j)=9.013e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.309e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.499e-04,	 q=	1(2), lambda(q)=1.109e+00, alpha(q-1,q)=0.000e+00dt(q)=2.634e-01
+Time: 1.090e-01s
++++ LimexTimestep +++10 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	1.245e+00	2.374e-01	2.634e-01	q=	2
++++ LimexTimestep +++11
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	1.483e+00	, 	1.746e+00	] with	2.634e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.634e-01, 2.634e-01, 1.483e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.163e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.966e-07    9.090e-01
+   # Average reduction over 1 steps: 9.090e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	1.483e+00	, 	1.746e+00	] with	1.317e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.317e-01, 1.317e-01, 1.483e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.082e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.029e-07    9.509e-01
+   # Average reduction over 1 steps: 9.509e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.317e-01, 1.317e-01, 1.614e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.029e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.803e-08    9.531e-01
+   # Average reduction over 1 steps: 9.531e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.684e+01/5.123e+01=5.239e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.891e+09	ei-2=2.063e+03	unorm2=4.891e+09	enorm2=2.063e+03	ratio2=4.219e-07	max. rel (squared) =4.219e-07
+ui-2=9.837e+04	ei-2=5.237e-01	unorm2=4.891e+09	enorm2=2.064e+03	ratio2=4.220e-07	max. rel (squared) =5.323e-06
+eps=6.496e-04
+ ErrorEst[1]=6.496e-04;
+j=1: eps=6.496e-04, lambda(j)=1.110e+00, epsilon(j)=9.011e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.308e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.496e-04,	 q=	1(2), lambda(q)=1.110e+00, alpha(q-1,q)=0.000e+00dt(q)=2.923e-01
+Time: 1.050e-01s
++++ LimexTimestep +++11 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	1.483e+00	2.634e-01	2.923e-01	q=	2
++++ LimexTimestep +++12
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	1.746e+00	, 	2.000e+00	] with	2.541e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.541e-01, 2.541e-01, 1.746e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.885e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.733e-07    9.191e-01
+   # Average reduction over 1 steps: 9.191e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	1.746e+00	, 	2.000e+00	] with	1.270e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.270e-01, 1.270e-01, 1.746e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.427e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.020e-08    9.568e-01
+   # Average reduction over 1 steps: 9.568e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.270e-01, 1.270e-01, 1.873e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.020e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.645e-08    9.584e-01
+   # Average reduction over 1 steps: 9.584e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.344e+01/4.498e+01=5.212e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.805e+09	ei-2=1.263e+03	unorm2=4.805e+09	enorm2=1.263e+03	ratio2=2.629e-07	max. rel (squared) =2.629e-07
+ui-2=1.002e+05	ei-2=2.958e-01	unorm2=4.805e+09	enorm2=1.264e+03	ratio2=2.630e-07	max. rel (squared) =2.951e-06
+eps=5.128e-04
+ ErrorEst[1]=5.128e-04;
+j=1: eps=5.128e-04, lambda(j)=1.249e+00, epsilon(j)=8.006e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.604e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.128e-04,	 q=	1(2), lambda(q)=1.249e+00, alpha(q-1,q)=0.000e+00dt(q)=3.651e-01
+Time: 1.090e-01s
++++ LimexTimestep +++12 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	1.746e+00	2.541e-01	3.651e-01	q=	2
++++ LimexTimestep +++13
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.000e+00	, 	2.100e+00	] with	1.000e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.000e-01, 1.000e-01, 2.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    2.383e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.780e-07    7.468e-01
+   # Average reduction over 1 steps: 7.468e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.000e+00	, 	2.100e+00	] with	5.000e-02
++++ Timestep +++1
+PREP: 1.000e+00, 5.000e-02, 5.000e-02, 2.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.191e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.845e-08    8.263e-01
+   # Average reduction over 1 steps: 8.263e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 5.000e-02, 5.000e-02, 2.050e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.845e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.737e-08    8.875e-01
+   # Average reduction over 1 steps: 8.875e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.659e+01/4.826e+01=5.508e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.782e+09	ei-2=6.222e+03	unorm2=4.782e+09	enorm2=6.222e+03	ratio2=1.301e-06	max. rel (squared) =1.301e-06
+ui-2=6.748e+04	ei-2=3.127e+01	unorm2=4.782e+09	enorm2=6.254e+03	ratio2=1.308e-06	max. rel (squared) =4.633e-04
+eps=1.144e-03
+ ErrorEst[1]=1.144e-03;
+j=1: eps=1.144e-03, lambda(j)=8.364e-01, epsilon(j)=1.196e+00<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=8.369e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=1.144e-03,	 q=	1(2), lambda(q)=8.364e-01, alpha(q-1,q)=0.000e+00dt(q)=8.364e-02
+Time: 1.190e-01s
++++ LimexTimestep +++13 FAILED
+LIMEX-REJECTING:	2.000e+00	1.000e-01	8.364e-02
++++ LimexTimestep +++13
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.000e+00	, 	2.084e+00	] with	8.364e-02
++++ Timestep +++1
+PREP: 1.000e+00, 8.364e-02, 8.364e-02, 2.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.993e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.534e-07    7.695e-01
+   # Average reduction over 1 steps: 7.695e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.000e+00	, 	2.084e+00	] with	4.182e-02
++++ Timestep +++1
+PREP: 1.000e+00, 4.182e-02, 4.182e-02, 2.000e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    9.966e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.403e-08    8.432e-01
+   # Average reduction over 1 steps: 8.432e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.182e-02, 4.182e-02, 2.042e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.403e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    7.551e-08    8.986e-01
+   # Average reduction over 1 steps: 8.986e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.266e+01/4.156e+01=5.453e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.785e+09	ei-2=3.889e+03	unorm2=4.785e+09	enorm2=3.889e+03	ratio2=8.127e-07	max. rel (squared) =8.127e-07
+ui-2=7.139e+04	ei-2=1.950e+01	unorm2=4.785e+09	enorm2=3.908e+03	ratio2=8.168e-07	max. rel (squared) =2.731e-04
+eps=9.037e-04
+ ErrorEst[1]=9.037e-04;
+j=1: eps=9.037e-04, lambda(j)=9.409e-01, epsilon(j)=1.063e+00<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=7.440e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=9.037e-04,	 q=	1(2), lambda(q)=9.409e-01, alpha(q-1,q)=0.000e+00dt(q)=7.869e-02
+Time: 1.300e-01s
++++ LimexTimestep +++13 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.000e+00	8.364e-02	7.869e-02	q=	2
++++ LimexTimestep +++14
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.084e+00	, 	2.162e+00	] with	7.869e-02
++++ Timestep +++1
+PREP: 1.000e+00, 7.869e-02, 7.869e-02, 2.084e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.401e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.214e-07    8.665e-01
+   # Average reduction over 1 steps: 8.665e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.084e+00	, 	2.162e+00	] with	3.935e-02
++++ Timestep +++1
+PREP: 1.000e+00, 3.935e-02, 3.935e-02, 2.084e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.006e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.473e-08    9.239e-01
+   # Average reduction over 1 steps: 9.239e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 3.935e-02, 3.935e-02, 2.123e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.473e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.030e-08    9.316e-01
+   # Average reduction over 1 steps: 9.316e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.766e+01/3.313e+01=5.331e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.772e+09	ei-2=1.504e+03	unorm2=4.772e+09	enorm2=1.504e+03	ratio2=3.152e-07	max. rel (squared) =3.152e-07
+ui-2=5.461e+04	ei-2=7.958e+00	unorm2=4.772e+09	enorm2=1.512e+03	ratio2=3.168e-07	max. rel (squared) =1.457e-04
+eps=5.629e-04
+ ErrorEst[1]=5.629e-04;
+j=1: eps=5.629e-04, lambda(j)=1.192e+00, epsilon(j)=8.388e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.872e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.629e-04,	 q=	1(2), lambda(q)=1.192e+00, alpha(q-1,q)=0.000e+00dt(q)=9.382e-02
+Time: 1.020e-01s
++++ LimexTimestep +++14 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.084e+00	7.869e-02	9.382e-02	q=	2
++++ LimexTimestep +++15
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.162e+00	, 	2.256e+00	] with	9.382e-02
++++ Timestep +++1
+PREP: 1.000e+00, 9.382e-02, 9.382e-02, 2.162e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.428e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.245e-07    8.717e-01
+   # Average reduction over 1 steps: 8.717e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.162e+00	, 	2.256e+00	] with	4.691e-02
++++ Timestep +++1
+PREP: 1.000e+00, 4.691e-02, 4.691e-02, 2.162e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.142e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.628e-08    9.281e-01
+   # Average reduction over 1 steps: 9.281e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.691e-02, 4.691e-02, 2.209e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.628e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.188e-08    9.337e-01
+   # Average reduction over 1 steps: 9.337e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.807e+01/3.392e+01=5.328e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.763e+09	ei-2=1.521e+03	unorm2=4.763e+09	enorm2=1.521e+03	ratio2=3.194e-07	max. rel (squared) =3.194e-07
+ui-2=4.264e+04	ei-2=7.264e+00	unorm2=4.763e+09	enorm2=1.529e+03	ratio2=3.209e-07	max. rel (squared) =1.704e-04
+eps=5.665e-04
+ ErrorEst[1]=5.665e-04;
+j=1: eps=5.665e-04, lambda(j)=1.188e+00, epsilon(j)=8.415e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.891e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.665e-04,	 q=	1(2), lambda(q)=1.188e+00, alpha(q-1,q)=0.000e+00dt(q)=1.115e-01
+Time: 1.070e-01s
++++ LimexTimestep +++15 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.162e+00	9.382e-02	1.115e-01	q=	2
++++ LimexTimestep +++16
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.256e+00	, 	2.368e+00	] with	1.115e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.115e-01, 1.115e-01, 2.256e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.462e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.275e-07    8.720e-01
+   # Average reduction over 1 steps: 8.720e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.256e+00	, 	2.368e+00	] with	5.574e-02
++++ Timestep +++1
+PREP: 1.000e+00, 5.574e-02, 5.574e-02, 2.256e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.311e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.790e-08    9.288e-01
+   # Average reduction over 1 steps: 9.288e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 5.574e-02, 5.574e-02, 2.312e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.790e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.339e-08    9.335e-01
+   # Average reduction over 1 steps: 9.335e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.846e+01/3.463e+01=5.331e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.758e+09	ei-2=1.580e+03	unorm2=4.758e+09	enorm2=1.580e+03	ratio2=3.320e-07	max. rel (squared) =3.320e-07
+ui-2=3.395e+04	ei-2=6.145e+00	unorm2=4.758e+09	enorm2=1.586e+03	ratio2=3.333e-07	max. rel (squared) =1.810e-04
+eps=5.773e-04
+ ErrorEst[1]=5.773e-04;
+j=1: eps=5.773e-04, lambda(j)=1.177e+00, epsilon(j)=8.495e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.947e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.773e-04,	 q=	1(2), lambda(q)=1.177e+00, alpha(q-1,q)=0.000e+00dt(q)=1.312e-01
+Time: 1.030e-01s
++++ LimexTimestep +++16 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.256e+00	1.115e-01	1.312e-01	q=	2
++++ LimexTimestep +++17
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.368e+00	, 	2.499e+00	] with	1.312e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.312e-01, 1.312e-01, 2.368e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.484e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.292e-07    8.704e-01
+   # Average reduction over 1 steps: 8.704e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.368e+00	, 	2.499e+00	] with	6.562e-02
++++ Timestep +++1
+PREP: 1.000e+00, 6.562e-02, 6.562e-02, 2.368e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.419e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.887e-08    9.283e-01
+   # Average reduction over 1 steps: 9.283e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 6.562e-02, 6.562e-02, 2.433e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.887e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.421e-08    9.323e-01
+   # Average reduction over 1 steps: 9.323e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.866e+01/3.497e+01=5.337e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.759e+09	ei-2=1.638e+03	unorm2=4.759e+09	enorm2=1.638e+03	ratio2=3.441e-07	max. rel (squared) =3.441e-07
+ui-2=2.745e+04	ei-2=4.720e+00	unorm2=4.759e+09	enorm2=1.643e+03	ratio2=3.451e-07	max. rel (squared) =1.719e-04
+eps=5.875e-04
+ ErrorEst[1]=5.875e-04;
+j=1: eps=5.875e-04, lambda(j)=1.167e+00, epsilon(j)=8.569e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.999e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.875e-04,	 q=	1(2), lambda(q)=1.167e+00, alpha(q-1,q)=0.000e+00dt(q)=1.531e-01
+Time: 9.600e-02s
++++ LimexTimestep +++17 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.368e+00	1.312e-01	1.531e-01	q=	2
++++ LimexTimestep +++18
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.499e+00	, 	2.652e+00	] with	1.531e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.531e-01, 1.531e-01, 2.499e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.490e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.292e-07    8.673e-01
+   # Average reduction over 1 steps: 8.673e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.499e+00	, 	2.652e+00	] with	7.657e-02
++++ Timestep +++1
+PREP: 1.000e+00, 7.657e-02, 7.657e-02, 2.499e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.450e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.904e-08    9.268e-01
+   # Average reduction over 1 steps: 9.268e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 7.657e-02, 7.657e-02, 2.575e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.904e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.423e-08    9.303e-01
+   # Average reduction over 1 steps: 9.303e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.866e+01/3.489e+01=5.348e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.766e+09	ei-2=1.699e+03	unorm2=4.766e+09	enorm2=1.699e+03	ratio2=3.564e-07	max. rel (squared) =3.564e-07
+ui-2=2.229e+04	ei-2=3.274e+00	unorm2=4.766e+09	enorm2=1.702e+03	ratio2=3.571e-07	max. rel (squared) =1.469e-04
+eps=5.976e-04
+ ErrorEst[1]=5.976e-04;
+j=1: eps=5.976e-04, lambda(j)=1.157e+00, epsilon(j)=8.643e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.050e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.976e-04,	 q=	1(2), lambda(q)=1.157e+00, alpha(q-1,q)=0.000e+00dt(q)=1.772e-01
+Time: 1.060e-01s
++++ LimexTimestep +++18 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.499e+00	1.531e-01	1.772e-01	q=	2
++++ LimexTimestep +++19
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.652e+00	, 	2.829e+00	] with	1.772e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.772e-01, 1.772e-01, 2.652e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.478e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.275e-07    8.631e-01
+   # Average reduction over 1 steps: 8.631e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.652e+00	, 	2.829e+00	] with	8.860e-02
++++ Timestep +++1
+PREP: 1.000e+00, 8.860e-02, 8.860e-02, 2.652e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.389e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.831e-08    9.245e-01
+   # Average reduction over 1 steps: 9.245e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 8.860e-02, 8.860e-02, 2.741e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.831e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.338e-08    9.277e-01
+   # Average reduction over 1 steps: 9.277e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.841e+01/3.432e+01=5.362e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.779e+09	ei-2=1.754e+03	unorm2=4.779e+09	enorm2=1.754e+03	ratio2=3.670e-07	max. rel (squared) =3.670e-07
+ui-2=1.792e+04	ei-2=2.076e+00	unorm2=4.779e+09	enorm2=1.756e+03	ratio2=3.675e-07	max. rel (squared) =1.158e-04
+eps=6.062e-04
+ ErrorEst[1]=6.062e-04;
+j=1: eps=6.062e-04, lambda(j)=1.149e+00, epsilon(j)=8.705e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.093e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.062e-04,	 q=	1(2), lambda(q)=1.149e+00, alpha(q-1,q)=0.000e+00dt(q)=2.036e-01
+Time: 1.100e-01s
++++ LimexTimestep +++19 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.652e+00	1.772e-01	2.036e-01	q=	2
++++ LimexTimestep +++20
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	2.829e+00	, 	3.033e+00	] with	2.036e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.036e-01, 2.036e-01, 2.829e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.447e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.242e-07    8.583e-01
+   # Average reduction over 1 steps: 8.583e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	2.829e+00	, 	3.033e+00	] with	1.018e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.018e-01, 1.018e-01, 2.829e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.236e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.670e-08    9.218e-01
+   # Average reduction over 1 steps: 9.218e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.018e-01, 1.018e-01, 2.931e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.670e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.169e-08    9.249e-01
+   # Average reduction over 1 steps: 9.249e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.791e+01/3.331e+01=5.377e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.799e+09	ei-2=1.786e+03	unorm2=4.799e+09	enorm2=1.786e+03	ratio2=3.721e-07	max. rel (squared) =3.721e-07
+ui-2=1.411e+04	ei-2=1.273e+00	unorm2=4.799e+09	enorm2=1.787e+03	ratio2=3.724e-07	max. rel (squared) =9.021e-05
+eps=6.103e-04
+ ErrorEst[1]=6.103e-04;
+j=1: eps=6.103e-04, lambda(j)=1.145e+00, epsilon(j)=8.734e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.114e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.103e-04,	 q=	1(2), lambda(q)=1.145e+00, alpha(q-1,q)=0.000e+00dt(q)=2.331e-01
+Time: 1.060e-01s
++++ LimexTimestep +++20 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	2.829e+00	2.036e-01	2.331e-01	q=	2
++++ LimexTimestep +++21
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	3.033e+00	, 	3.266e+00	] with	2.331e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.331e-01, 2.331e-01, 3.033e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.403e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.198e-07    8.536e-01
+   # Average reduction over 1 steps: 8.536e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	3.033e+00	, 	3.266e+00	] with	1.165e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.165e-01, 1.165e-01, 3.033e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    7.016e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.447e-08    9.189e-01
+   # Average reduction over 1 steps: 9.189e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.165e-01, 1.165e-01, 3.149e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.447e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.946e-08    9.223e-01
+   # Average reduction over 1 steps: 9.223e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.725e+01/3.199e+01=5.391e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.827e+09	ei-2=1.781e+03	unorm2=4.827e+09	enorm2=1.781e+03	ratio2=3.689e-07	max. rel (squared) =3.689e-07
+ui-2=1.079e+04	ei-2=8.322e-01	unorm2=4.827e+09	enorm2=1.781e+03	ratio2=3.691e-07	max. rel (squared) =7.711e-05
+eps=6.075e-04
+ ErrorEst[1]=6.075e-04;
+j=1: eps=6.075e-04, lambda(j)=1.148e+00, epsilon(j)=8.714e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.100e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=6.075e-04,	 q=	1(2), lambda(q)=1.148e+00, alpha(q-1,q)=0.000e+00dt(q)=2.674e-01
+Time: 1.000e-01s
++++ LimexTimestep +++21 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	3.033e+00	2.331e-01	2.674e-01	q=	2
++++ LimexTimestep +++22
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	3.266e+00	, 	3.533e+00	] with	2.674e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.674e-01, 2.674e-01, 3.266e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.355e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.151e-07    8.497e-01
+   # Average reduction over 1 steps: 8.497e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	3.266e+00	, 	3.533e+00	] with	1.337e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.337e-01, 1.337e-01, 3.266e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.774e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    6.207e-08    9.163e-01
+   # Average reduction over 1 steps: 9.163e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.337e-01, 1.337e-01, 3.400e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.207e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.712e-08    9.202e-01
+   # Average reduction over 1 steps: 9.202e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.653e+01/3.061e+01=5.401e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.861e+09	ei-2=1.739e+03	unorm2=4.861e+09	enorm2=1.739e+03	ratio2=3.578e-07	max. rel (squared) =3.578e-07
+ui-2=7.998e+03	ei-2=6.270e-01	unorm2=4.861e+09	enorm2=1.740e+03	ratio2=3.579e-07	max. rel (squared) =7.840e-05
+eps=5.983e-04
+ ErrorEst[1]=5.983e-04;
+j=1: eps=5.983e-04, lambda(j)=1.156e+00, epsilon(j)=8.648e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=6.053e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.983e-04,	 q=	1(2), lambda(q)=1.156e+00, alpha(q-1,q)=0.000e+00dt(q)=3.093e-01
+Time: 1.070e-01s
++++ LimexTimestep +++22 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	3.266e+00	2.674e-01	3.093e-01	q=	2
++++ LimexTimestep +++23
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	3.533e+00	, 	3.843e+00	] with	3.093e-01
++++ Timestep +++1
+PREP: 1.000e+00, 3.093e-01, 3.093e-01, 3.533e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.311e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.110e-07    8.469e-01
+   # Average reduction over 1 steps: 8.469e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	3.533e+00	, 	3.843e+00	] with	1.546e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.546e-01, 1.546e-01, 3.533e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.554e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.991e-08    9.142e-01
+   # Average reduction over 1 steps: 9.142e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.546e-01, 1.546e-01, 3.688e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.991e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.505e-08    9.188e-01
+   # Average reduction over 1 steps: 9.188e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.588e+01/2.937e+01=5.407e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.902e+09	ei-2=1.674e+03	unorm2=4.902e+09	enorm2=1.674e+03	ratio2=3.415e-07	max. rel (squared) =3.415e-07
+ui-2=5.727e+03	ei-2=5.349e-01	unorm2=4.902e+09	enorm2=1.675e+03	ratio2=3.417e-07	max. rel (squared) =9.339e-05
+eps=5.845e-04
+ ErrorEst[1]=5.845e-04;
+j=1: eps=5.845e-04, lambda(j)=1.170e+00, epsilon(j)=8.548e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.983e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.845e-04,	 q=	1(2), lambda(q)=1.170e+00, alpha(q-1,q)=0.000e+00dt(q)=3.618e-01
+Time: 1.420e-01s
++++ LimexTimestep +++23 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	3.533e+00	3.093e-01	3.618e-01	q=	2
++++ LimexTimestep +++24
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	3.843e+00	, 	4.204e+00	] with	3.618e-01
++++ Timestep +++1
+PREP: 1.000e+00, 3.618e-01, 3.618e-01, 3.843e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.278e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.080e-07    8.451e-01
+   # Average reduction over 1 steps: 8.451e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	3.843e+00	, 	4.204e+00	] with	1.809e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.809e-01, 1.809e-01, 3.843e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.388e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.831e-08    9.128e-01
+   # Average reduction over 1 steps: 9.128e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.809e-01, 1.809e-01, 4.023e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.831e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.354e-08    9.181e-01
+   # Average reduction over 1 steps: 9.181e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.538e+01/2.842e+01=5.410e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=4.950e+09	ei-2=1.603e+03	unorm2=4.950e+09	enorm2=1.603e+03	ratio2=3.238e-07	max. rel (squared) =3.238e-07
+ui-2=3.953e+03	ei-2=4.817e-01	unorm2=4.950e+09	enorm2=1.603e+03	ratio2=3.239e-07	max. rel (squared) =1.219e-04
+eps=5.691e-04
+ ErrorEst[1]=5.691e-04;
+j=1: eps=5.691e-04, lambda(j)=1.186e+00, epsilon(j)=8.434e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.904e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.691e-04,	 q=	1(2), lambda(q)=1.186e+00, alpha(q-1,q)=0.000e+00dt(q)=4.290e-01
+Time: 1.250e-01s
++++ LimexTimestep +++24 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	3.843e+00	3.618e-01	4.290e-01	q=	2
++++ LimexTimestep +++25
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	4.204e+00	, 	4.633e+00	] with	4.290e-01
++++ Timestep +++1
+PREP: 1.000e+00, 4.290e-01, 4.290e-01, 4.204e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.259e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.062e-07    8.436e-01
+   # Average reduction over 1 steps: 8.436e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	4.204e+00	, 	4.633e+00	] with	2.145e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.145e-01, 2.145e-01, 4.204e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.294e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.739e-08    9.117e-01
+   # Average reduction over 1 steps: 9.117e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 2.145e-01, 2.145e-01, 4.419e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.739e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.265e-08    9.175e-01
+   # Average reduction over 1 steps: 9.175e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.505e+01/2.780e+01=5.414e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.007e+09	ei-2=1.547e+03	unorm2=5.007e+09	enorm2=1.547e+03	ratio2=3.089e-07	max. rel (squared) =3.089e-07
+ui-2=2.617e+03	ei-2=4.337e-01	unorm2=5.007e+09	enorm2=1.547e+03	ratio2=3.090e-07	max. rel (squared) =1.657e-04
+eps=5.559e-04
+ ErrorEst[1]=5.559e-04;
+j=1: eps=5.559e-04, lambda(j)=1.200e+00, epsilon(j)=8.336e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.835e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.559e-04,	 q=	1(2), lambda(q)=1.200e+00, alpha(q-1,q)=0.000e+00dt(q)=5.146e-01
+Time: 1.050e-01s
++++ LimexTimestep +++25 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	4.204e+00	4.290e-01	5.146e-01	q=	2
++++ LimexTimestep +++26
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	4.633e+00	, 	5.148e+00	] with	5.146e-01
++++ Timestep +++1
+PREP: 1.000e+00, 5.146e-01, 5.146e-01, 4.633e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.253e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.053e-07    8.407e-01
+   # Average reduction over 1 steps: 8.407e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	4.633e+00	, 	5.148e+00	] with	2.573e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.573e-01, 2.573e-01, 4.633e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.263e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.701e-08    9.102e-01
+   # Average reduction over 1 steps: 9.102e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 2.573e-01, 2.573e-01, 4.891e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.701e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.221e-08    9.157e-01
+   # Average reduction over 1 steps: 9.157e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.487e+01/2.742e+01=5.424e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.072e+09	ei-2=1.532e+03	unorm2=5.072e+09	enorm2=1.532e+03	ratio2=3.020e-07	max. rel (squared) =3.020e-07
+ui-2=1.653e+03	ei-2=3.783e-01	unorm2=5.072e+09	enorm2=1.532e+03	ratio2=3.021e-07	max. rel (squared) =2.289e-04
+eps=5.496e-04
+ ErrorEst[1]=5.496e-04;
+j=1: eps=5.496e-04, lambda(j)=1.206e+00, epsilon(j)=8.289e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.802e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.496e-04,	 q=	1(2), lambda(q)=1.206e+00, alpha(q-1,q)=0.000e+00dt(q)=6.208e-01
+Time: 1.260e-01s
++++ LimexTimestep +++26 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	4.633e+00	5.146e-01	6.208e-01	q=	2
++++ LimexTimestep +++27
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	5.148e+00	, 	5.769e+00	] with	6.208e-01
++++ Timestep +++1
+PREP: 1.000e+00, 6.208e-01, 6.208e-01, 5.148e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.249e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.042e-07    8.344e-01
+   # Average reduction over 1 steps: 8.344e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	5.148e+00	, 	5.769e+00	] with	3.104e-01
++++ Timestep +++1
+PREP: 1.000e+00, 3.104e-01, 3.104e-01, 5.148e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.245e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.664e-08    9.071e-01
+   # Average reduction over 1 steps: 9.071e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 3.104e-01, 3.104e-01, 5.458e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.664e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.164e-08    9.117e-01
+   # Average reduction over 1 steps: 9.117e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.469e+01/2.698e+01=5.445e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.144e+09	ei-2=1.575e+03	unorm2=5.144e+09	enorm2=1.575e+03	ratio2=3.062e-07	max. rel (squared) =3.062e-07
+ui-2=9.885e+02	ei-2=3.131e-01	unorm2=5.144e+09	enorm2=1.575e+03	ratio2=3.063e-07	max. rel (squared) =3.167e-04
+eps=5.534e-04
+ ErrorEst[1]=5.534e-04;
+j=1: eps=5.534e-04, lambda(j)=1.202e+00, epsilon(j)=8.317e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.822e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.534e-04,	 q=	1(2), lambda(q)=1.202e+00, alpha(q-1,q)=0.000e+00dt(q)=7.465e-01
+Time: 1.460e-01s
++++ LimexTimestep +++27 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	5.148e+00	6.208e-01	7.465e-01	q=	2
++++ LimexTimestep +++28
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	5.769e+00	, 	6.515e+00	] with	7.465e-01
++++ Timestep +++1
+PREP: 1.000e+00, 7.465e-01, 7.465e-01, 5.769e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.231e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.014e-07    8.237e-01
+   # Average reduction over 1 steps: 8.237e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	5.769e+00	, 	6.515e+00	] with	3.732e-01
++++ Timestep +++1
+PREP: 1.000e+00, 3.732e-01, 3.732e-01, 5.769e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    6.154e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.547e-08    9.013e-01
+   # Average reduction over 1 steps: 9.013e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 3.732e-01, 3.732e-01, 6.142e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.547e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.019e-08    9.049e-01
+   # Average reduction over 1 steps: 9.049e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.431e+01/2.611e+01=5.481e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.223e+09	ei-2=1.657e+03	unorm2=5.223e+09	enorm2=1.657e+03	ratio2=3.173e-07	max. rel (squared) =3.173e-07
+ui-2=5.573e+02	ei-2=2.414e-01	unorm2=5.223e+09	enorm2=1.658e+03	ratio2=3.174e-07	max. rel (squared) =4.332e-04
+eps=5.634e-04
+ ErrorEst[1]=5.634e-04;
+j=1: eps=5.634e-04, lambda(j)=1.192e+00, epsilon(j)=8.392e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.874e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.634e-04,	 q=	1(2), lambda(q)=1.192e+00, alpha(q-1,q)=0.000e+00dt(q)=8.895e-01
+Time: 1.150e-01s
++++ LimexTimestep +++28 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	5.769e+00	7.465e-01	8.895e-01	q=	2
++++ LimexTimestep +++29
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	6.515e+00	, 	7.405e+00	] with	8.895e-01
++++ Timestep +++1
+PREP: 1.000e+00, 8.895e-01, 8.895e-01, 6.515e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.184e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    9.579e-08    8.087e-01
+   # Average reduction over 1 steps: 8.087e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	6.515e+00	, 	7.405e+00	] with	4.448e-01
++++ Timestep +++1
+PREP: 1.000e+00, 4.448e-01, 4.448e-01, 6.515e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.922e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    5.287e-08    8.928e-01
+   # Average reduction over 1 steps: 8.928e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 4.448e-01, 4.448e-01, 6.960e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.287e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    4.734e-08    8.954e-01
+   # Average reduction over 1 steps: 8.954e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.357e+01/2.455e+01=5.529e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.305e+09	ei-2=1.721e+03	unorm2=5.305e+09	enorm2=1.721e+03	ratio2=3.244e-07	max. rel (squared) =3.244e-07
+ui-2=2.953e+02	ei-2=1.722e-01	unorm2=5.305e+09	enorm2=1.721e+03	ratio2=3.244e-07	max. rel (squared) =5.830e-04
+eps=5.696e-04
+ ErrorEst[1]=5.696e-04;
+j=1: eps=5.696e-04, lambda(j)=1.185e+00, epsilon(j)=8.438e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.906e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.696e-04,	 q=	1(2), lambda(q)=1.185e+00, alpha(q-1,q)=0.000e+00dt(q)=1.054e+00
+Time: 1.080e-01s
++++ LimexTimestep +++29 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	6.515e+00	8.895e-01	1.054e+00	q=	2
++++ LimexTimestep +++30
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	7.405e+00	, 	8.459e+00	] with	1.054e+00
++++ Timestep +++1
+PREP: 1.000e+00, 1.054e+00, 1.054e+00, 7.405e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.109e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.760e-08    7.898e-01
+   # Average reduction over 1 steps: 7.898e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	7.405e+00	, 	8.459e+00	] with	5.271e-01
++++ Timestep +++1
+PREP: 1.000e+00, 5.271e-01, 5.271e-01, 7.405e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.546e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    4.889e-08    8.814e-01
+   # Average reduction over 1 steps: 8.814e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 5.271e-01, 5.271e-01, 7.932e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    4.889e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    4.319e-08    8.834e-01
+   # Average reduction over 1 steps: 8.834e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.249e+01/2.234e+01=5.589e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.387e+09	ei-2=1.720e+03	unorm2=5.387e+09	enorm2=1.720e+03	ratio2=3.192e-07	max. rel (squared) =3.192e-07
+ui-2=1.464e+02	ei-2=1.144e-01	unorm2=5.387e+09	enorm2=1.720e+03	ratio2=3.192e-07	max. rel (squared) =7.816e-04
+eps=5.650e-04
+ ErrorEst[1]=5.650e-04;
+j=1: eps=5.650e-04, lambda(j)=1.190e+00, epsilon(j)=8.404e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.883e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.650e-04,	 q=	1(2), lambda(q)=1.190e+00, alpha(q-1,q)=0.000e+00dt(q)=1.254e+00
+Time: 1.160e-01s
++++ LimexTimestep +++30 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	7.405e+00	1.054e+00	1.254e+00	q=	2
++++ LimexTimestep +++31
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	8.459e+00	, 	9.713e+00	] with	1.254e+00
++++ Timestep +++1
+PREP: 1.000e+00, 1.254e+00, 1.254e+00, 8.459e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.013e-07      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    7.764e-08    7.662e-01
+   # Average reduction over 1 steps: 7.662e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	8.459e+00	, 	9.713e+00	] with	6.272e-01
++++ Timestep +++1
+PREP: 1.000e+00, 6.272e-01, 6.272e-01, 8.459e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    5.066e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    4.391e-08    8.667e-01
+   # Average reduction over 1 steps: 8.667e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 6.272e-01, 6.272e-01, 9.086e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    4.391e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    3.813e-08    8.684e-01
+   # Average reduction over 1 steps: 8.684e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:1.116e+01/1.971e+01=5.664e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.466e+09	ei-2=1.648e+03	unorm2=5.466e+09	enorm2=1.648e+03	ratio2=3.014e-07	max. rel (squared) =3.014e-07
+ui-2=6.706e+01	ei-2=7.179e-02	unorm2=5.466e+09	enorm2=1.648e+03	ratio2=3.015e-07	max. rel (squared) =1.071e-03
+eps=5.491e-04
+ ErrorEst[1]=5.491e-04;
+j=1: eps=5.491e-04, lambda(j)=1.207e+00, epsilon(j)=8.284e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=5.799e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=5.491e-04,	 q=	1(2), lambda(q)=1.207e+00, alpha(q-1,q)=0.000e+00dt(q)=1.514e+00
+Time: 1.440e-01s
++++ LimexTimestep +++31 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	8.459e+00	1.254e+00	1.514e+00	q=	2
++++ LimexTimestep +++32
+ntest=2
+k= 0, A[k]=4.000e+00, gamma[k]=2.000e+00	1.118e+00[1.000e+00,1.000e+00,7.000e+00,7.000e+00,1.000e-03]	
+Set space:IGridFunctionSpace+++ Integrating: [	9.713e+00	, 	1.000e+01	] with	2.866e-01
++++ Timestep +++1
+PREP: 1.000e+00, 2.866e-01, 2.866e-01, 9.713e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    1.711e-08      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    1.601e-08    9.360e-01
+   # Average reduction over 1 steps: 9.360e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
+Set space:IGridFunctionSpace+++ Integrating: [	9.713e+00	, 	1.000e+01	] with	1.433e-01
++++ Timestep +++1
+PREP: 1.000e+00, 1.433e-01, 1.433e-01, 9.713e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.555e-09      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    8.271e-09    9.669e-01
+   # Average reduction over 1 steps: 9.669e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Computing consistency error: 
++++ Timestep +++2
+PREP: 1.000e+00, 1.433e-01, 1.433e-01, 9.857e+00
+
+   # ########     Newton Solver     #######################
+   # ########  (Linear Solver: LU)  #######################
+   #   Iter      Defect         Rate 
+   #    0:    8.271e-09      -------
+
+ILUT: please use 'set_ordering_algorithm(..)' in the future
+   #    1:    7.998e-09    9.670e-01
+   # Average reduction over 1 steps: 9.670e-01
+   # Maximum numbers of 1 iterations reached without convergence.
+Checking consistency:2.096e+00/4.057e+00=5.167e-01
+scaling=1,1: ns[1]=2ns2[0]=1=1.000e+00
+ui-2=5.485e+09	ei-2=5.644e+00	unorm2=5.485e+09	enorm2=5.644e+00	ratio2=1.029e-09	max. rel (squared) =1.029e-09
+ui-2=5.320e+01	ei-2=2.592e-04	unorm2=5.485e+09	enorm2=5.644e+00	ratio2=1.029e-09	max. rel (squared) =4.872e-06
+eps=3.208e-05
+ ErrorEst[1]=3.208e-05;
+j=1: eps=3.208e-05, lambda(j)=4.994e+00, epsilon(j)=2.002e-01<= alpha(k, qcurr)=1.118e+00< alpha(k, qcurr+1)=0.000e+00, A=7.000e+00, W=1.402e+00
++++++
+get_increase_factor() gives 2.000e+00 
++++++++koptim=	1,	 eps(k)=3.208e-05,	 q=	1(2), lambda(q)=4.994e+00, alpha(q-1,q)=0.000e+00dt(q)=3.028e+00
+Time: 1.290e-01s
++++ LimexTimestep +++32 ACCEPTED
+               :	 time 	 dt (success) 	 dt (pred) 	q=	 order (curr)2
+LIMEX-ACCEPTING:	9.713e+00	2.866e-01	3.028e+00	q=	2
+Volume of one cell is: 17280μm³
+Volume of domain is: 12705882.352941176μm³
+Volume of intracellular space is: 10800000μm³
+Volume of extracellular space is: 1905882.352941176μm³
+surface to volume ratio is: 0.2975 1/μm
+
+Area single intercalated disc perpendicular to the x direction: 100.8μm²
+Area single intercalated disc perpendicular to the y direction: 432.0μm²
+Area single intercalated disc perpendicular to the z direction: 288.0μm²
+Area intercalated discs perpendicular to the x direction: 60480.0μm²
+Area intercalated discs perpendicular to the y direction: 259200.0μm²
+Area intercalated discs perpendicular to the z direction: 0.0μm²
+Value gx: 0.6857142857142857
+Value gy: 16.0
+Value sigmaix: 2.0169491525423727e-07 S/μm
+Value sigmaiy: 1.9999999999999997e-08 S/μm
+Value sigmaex: 2.9999999999999993e-07 S/μm
+Value sigmaey: 2.9999999999999993e-07 S/μm
+Value sigmaez: 2.9999999999999993e-07 S/μm
+Loading Domain 'grids/cells25x25.ugx'...
+Domain loaded.
+approximation space:
+chiCm = 2.9749999999999997e-12
